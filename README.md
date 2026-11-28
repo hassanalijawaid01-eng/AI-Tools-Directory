@@ -15,6 +15,7 @@ Our mission is to make AI easier to discover and accessible to students, develop
 | [Google Gemini](https://gemini.google.com) | AI Assistant | Research and everyday productivity |
 | [Perplexity](https://www.perplexity.ai) | AI Research | AI-powered search and research |
 | [Canva](https://www.canva.com) | AI Design | Graphic design and creative content |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | AI Assistant | Multi-agent desktop workspace for document Q&A with citations and other project work |
 
 ## 📂 Categories
 
