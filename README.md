@@ -15,6 +15,7 @@ Our mission is to make AI easier to discover and accessible to students, develop
 | [Google Gemini](https://gemini.google.com) | AI Assistant | Research and everyday productivity |
 | [Perplexity](https://www.perplexity.ai) | AI Research | AI-powered search and research |
 | [Canva](https://www.canva.com) | AI Design | Graphic design and creative content |
+| [LobbyClip](https://www.lobbyclip.com/) | AI Video Generators | Two-photo Hotel Lobby-style duo clips for friends, couples or pets; paid 1-15-second 480p/720p MP4 export |
 
 ## 📂 Categories
 
