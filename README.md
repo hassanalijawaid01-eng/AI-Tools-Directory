@@ -15,6 +15,7 @@ Our mission is to make AI easier to discover and accessible to students, develop
 | [Google Gemini](https://gemini.google.com) | AI Assistant | Research and everyday productivity |
 | [Perplexity](https://www.perplexity.ai) | AI Research | AI-powered search and research |
 | [Canva](https://www.canva.com) | AI Design | Graphic design and creative content |
+| [Sofia](https://www.sofia-post.com/en) | AI Writing | Drafts social media captions from photos and short messages |
 
 ## 📂 Categories
 
